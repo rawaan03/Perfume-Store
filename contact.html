@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لمسة باريس للعطور | اطلب عطرك</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="logo">لمسة باريس للعطور</div>
+        <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+        <nav class="main-nav" id="mainNav">
+            <ul>
+                <li>
+                    <a href="index.html">الرئيسية</a>
+                </li>
+                <li>
+                    <a href="collection.html">مجموعة العطور</a>
+                </li>
+                <li>
+                    <a href="contact.html" class="active">اطلب عطرك</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h1 class="section-title">اطلب عطرك الفرنسي الان</h1>
+            <p class="section-subtitle">املأ النموذج التالي وسنتواصل معك لتأكيد الطلب والتوصيل.</p>
+
+            <form class="order-form" id="orderForm" novalidate>
+                <div class="form-group">
+                    <label for="fullName">الاسم الكامل</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك الكامل" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="perfumeSelect">اختر العطر المطلوب</label>
+                    <select id="perfumeSelect" name="perfumeSelect" required>
+                        <option value="">-- اختر من القائمة --</option>
+                        <option value="شانيل رقم 5 (Chanel N°5)">شانيل رقم 5 (Chanel N°5) - 420 ₪</option>
+                        <option value="ديور سوفاج (Dior Sauvage)">ديور سوفاج (Dior Sauvage) - 380 ₪</option>
+                        <option value="إيف سان لوران ليبر (YSL Libre)">إيف سان لوران ليبر (YSL Libre) - 395 ₪</option>
+                        <option value="لانكوم لا في إي بيل (La Vie Est Belle)">لانكوم لا في إي بيل - 360 ₪</option>
+                        <option value="بلو دو شانيل (Bleu de Chanel)">بلو دو شانيل (Bleu de Chanel) - 410 ₪</option>
+                        <option value="مس ديور (Miss Dior)">مس ديور (Miss Dior) - 370 ₪</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">ملاحظات اضافية او العنوان</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="اكتب عنوان التوصيل او اي ملاحظة..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">ارسال الطلب</button>
+                <div class="form-feedback" id="formFeedback"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 لمسة باريس للعطور - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
